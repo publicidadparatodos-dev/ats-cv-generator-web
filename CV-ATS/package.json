@@ -1,0 +1,11 @@
+{
+  "name": "ats-cv-generator-web",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@sparticuz/chromium": "^127.0.0",
+    "puppeteer-core": "^23.7.0",
+    "mustache": "^4.2.0",
+    "docx": "^8.5.0"
+  }
+}
